@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<base href="./">
+<meta name="theme-color" content="#0B1B13">
+<meta name="description" content="THREE WORLD'S BAR — Your third world, where feelings recharge. Private rooftop cocktail bar in Long Hải.">
+<title>THREE WORLD'S BAR — Your third world</title>
+<link rel="icon" type="image/png" href="images/three-worlds-mark.png">
+<style>
+:root{--bg:#0B1B13;--panel:#0F2B1D;--panel2:#153A28;--wine:#1B563B;--wine2:#2A704D;--gold:#C7A45F;--ivory:#F0E8D8;--muted:#B8C6B9;--line:#ffffff24;--serif:Georgia,'Times New Roman',serif;--sans:Arial,Helvetica,sans-serif;--max:1220px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ivory);font-family:var(--serif)}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}button{cursor:pointer}.wrap{width:min(calc(100% - 48px),var(--max));margin:auto}.eyebrow{font:10px var(--sans);letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}.serif-italic{font-style:italic;color:var(--gold)}
+.topbar{position:absolute;z-index:10;left:0;right:0;top:0;border-bottom:1px solid var(--line);background:linear-gradient(180deg,#06170FD9,transparent);}.nav{height:82px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:13px}.brand-mark{width:43px;height:43px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:20px}.brand-name{font-size:16px;letter-spacing:.14em;line-height:1.15}.brand-name small{display:block;font:9px var(--sans);letter-spacing:.34em;color:var(--gold);margin-top:6px}.navlinks{display:flex;align-items:center;gap:26px;font:10px var(--sans);letter-spacing:.15em;text-transform:uppercase;color:#e4dcd4}.navlinks a:hover{color:var(--gold)}.navright{display:flex;align-items:center;gap:10px}.lang{border:1px solid #ffffff55;background:#0B1B1388;color:var(--ivory);padding:8px 11px;font:10px var(--sans);letter-spacing:.1em}.book-nav{padding:11px 15px;border:1px solid var(--gold);color:var(--gold);font:9px var(--sans);letter-spacing:.15em;text-transform:uppercase}.menu-toggle{display:none;border:1px solid #ffffff66;background:transparent;color:white;padding:9px 11px}
+.hero{min-height:820px;height:100vh;max-height:980px;display:flex;align-items:center;position:relative;background:linear-gradient(90deg,#06180FEF 0%,#06180FBB 43%,#06180F30 100%),linear-gradient(0deg,var(--bg),transparent 36%),url('images/rooftop-cocktail.jpg') center/cover}.hero:after{content:"";position:absolute;inset:14% 5% 9%;border:1px solid #C7A45F40;pointer-events:none}.hero-content{position:relative;z-index:1;padding:120px 0 70px;max-width:760px}.hero-est{font:10px var(--sans);letter-spacing:.3em;color:var(--gold);text-transform:uppercase}.hero h1{font-size:clamp(58px,8.7vw,116px);line-height:.88;letter-spacing:-.055em;font-weight:400;margin:27px 0}.hero h1 em{display:block;color:var(--gold);font-weight:400}.hero-copy{font:14px/1.9 var(--sans);color:#ded4cc;max-width:490px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:33px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 21px;border:1px solid var(--gold);font:9px var(--sans);letter-spacing:.17em;text-transform:uppercase;transition:.25s}.btn.gold{background:var(--gold);color:#102D20}.btn:hover{background:var(--ivory);border-color:var(--ivory);color:#0B1B13}.hero-bottom{position:absolute;z-index:2;bottom:34px;left:0;right:0;display:flex;justify-content:space-between;color:#c8b9ac;font:9px var(--sans);letter-spacing:.2em;text-transform:uppercase}
+.section{padding:112px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:35px;margin-bottom:52px}.section-head h2,.about-copy h2,.contact h2{font-size:clamp(40px,5vw,68px);font-weight:400;line-height:.98;letter-spacing:-.04em;margin:15px 0 0}.section-head p{max-width:390px;margin:0;color:var(--muted);font:13px/1.9 var(--sans)}.about{background:var(--panel);}.about-grid{display:grid;grid-template-columns:1.04fr .96fr;gap:8vw;align-items:center}.image-frame{position:relative;padding:0 36px 36px 0}.image-frame:after{content:"";position:absolute;right:0;bottom:0;width:62%;height:57%;border:1px solid var(--gold);z-index:0}.image-frame img{position:relative;z-index:1;width:100%;height:520px;object-fit:cover;filter:saturate(.72);display:block}.about-copy p{font:13px/2 var(--sans);color:#c9beb6}.about-copy .lead{font:italic 21px/1.5 var(--serif);color:var(--ivory)}.about-copy .btn{margin-top:15px}.principles{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);margin-top:65px;border:1px solid var(--line)}.principle{background:var(--panel);padding:24px}.principle b{display:block;color:var(--gold);font-size:24px;font-weight:400;margin-bottom:9px}.principle span{font:9px var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.founders{background:#0B281B}.founder-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.founder-card{background:#0B1B13;border:1px solid #C7A45F44;overflow:hidden}.founder-card>img{width:100%;height:360px;display:block;object-fit:cover;object-position:center 34%;filter:saturate(.78)}.founder-card:nth-child(3)>img{object-position:center 28%}.founder-visual{height:360px;position:relative;overflow:hidden;background:#0F2B1D;isolation:isolate}.founder-visual:before{content:'';position:absolute;inset:-16px;background-size:cover;background-position:center;filter:blur(12px) brightness(.48) saturate(.55);transform:scale(1.12);z-index:-2}.founder-card:nth-child(1) .founder-visual:before{background-image:url('images/bar-wide.jpg')}.founder-card:nth-child(2) .founder-visual:before{background-image:url('images/cocktails-food.jpg')}.founder-visual:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,#0B1B1318,#0B1B1399);z-index:-1}.founder-visual span{position:absolute;left:0;right:0;bottom:22px;text-align:center;color:#D4B773;font:9px var(--sans);letter-spacing:.24em;text-transform:uppercase}.founder-body{padding:23px}.founder-body h3{font-size:25px;font-weight:400;margin:9px 0 7px;letter-spacing:.04em}.founder-role{font:9px/1.7 var(--sans);letter-spacing:.13em;text-transform:uppercase;color:var(--gold)!important}.founder-body p:not(.founder-role){font:12px/1.8 var(--sans);color:var(--muted);min-height:66px}.founder-closing{text-align:center;max-width:800px;margin:58px auto 0}.founder-closing h3{font:italic clamp(25px,3vw,38px) var(--serif);font-weight:400;color:var(--gold);margin:0 0 17px}.founder-closing p{font:12px/1.9 var(--sans);color:#c9beb6;margin:0}.
+.space{background:#0D281A}.space-grid{display:grid;grid-template-columns:1.17fr .83fr;gap:16px}.space-main img{width:100%;height:540px;object-fit:cover;display:block;filter:saturate(.72)}.space-side{display:grid;grid-template-rows:1fr 1fr;gap:16px}.space-side img{width:100%;height:262px;object-fit:cover;display:block;filter:saturate(.72)}.space-caption{display:flex;justify-content:space-between;gap:20px;padding-top:17px;color:var(--muted);font:10px var(--sans);letter-spacing:.12em;text-transform:uppercase}.space-caption strong{color:var(--gold);font-weight:400}
+.menu-section{background:var(--panel)}.menu-intro{display:flex;justify-content:space-between;gap:30px;align-items:end;margin-bottom:35px}.menu-intro p{max-width:420px;color:var(--muted);font:12px/1.8 var(--sans)}.menu-toolbar{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:24px}.filter{border:1px solid #ffffff35;background:transparent;color:#d8ccc3;padding:10px 13px;font:9px var(--sans);letter-spacing:.12em;text-transform:uppercase}.filter.active,.filter:hover{background:var(--gold);border-color:var(--gold);color:#0F2B1D}.menu-search{width:min(100%,320px);background:#0B1B13;border:1px solid #ffffff30;color:var(--ivory);padding:12px 14px;font:12px var(--sans);outline:none}.menu-search:focus{border-color:var(--gold)}.menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.menu-card{background:#0B1B13;border:1px solid #ffffff17;padding:19px 18px;min-height:142px;display:flex;flex-direction:column;justify-content:space-between;transition:.2s}.menu-card:hover{border-color:#C7A45F77;transform:translateY(-2px)}.menu-card-top{display:flex;justify-content:space-between;gap:12px}.menu-card h3{margin:0;font:19px var(--serif);font-weight:400;letter-spacing:.035em}.price{white-space:nowrap;color:var(--gold);font:12px var(--sans);letter-spacing:.04em}.ingredients{font:9px/1.7 var(--sans);letter-spacing:.09em;color:#a99d96;text-transform:uppercase;margin-top:13px}.menu-empty{display:none;grid-column:1/-1;padding:35px;text-align:center;color:var(--muted);font:12px var(--sans)}.menu-note{margin-top:25px;color:#958983;font:10px/1.7 var(--sans)}
+.experience{background:var(--wine);text-align:center;padding:100px 24px}.experience blockquote{font:italic clamp(28px,4vw,49px)/1.25 var(--serif);max-width:890px;margin:25px auto;color:var(--ivory)}.experience p{font:10px var(--sans);letter-spacing:.25em;text-transform:uppercase;color:#E5D2A8}.contact{background:var(--panel)}.contact-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:8vw}.contact-info p{color:var(--muted);font:13px/1.9 var(--sans)}.info-row{border-top:1px solid var(--line);padding:18px 0}.info-row strong{display:block;color:var(--gold);font:9px var(--sans);letter-spacing:.2em;text-transform:uppercase;margin-bottom:8px}.info-row span{font:13px/1.6 var(--sans);color:#e2d8cf}.contact-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:23px}
+.social-follow{margin-top:34px;padding-top:23px;border-top:1px solid var(--line)}
+.social-heading{display:flex;flex-direction:column;gap:7px;margin-bottom:15px}
+.social-heading strong{font:10px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.social-heading span{font:11px/1.6 var(--sans);color:var(--muted)}
+.social-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.social-card{min-width:0;display:flex;align-items:center;gap:11px;padding:11px;background:#0B1B13;border:1px solid #ffffff20;transition:.2s}
+.social-card:hover{border-color:#C7A45Faa;transform:translateY(-2px)}
+.social-card img{display:block;width:76px;height:76px;flex:0 0 76px;object-fit:contain;background:#fff;border-radius:7px;padding:4px}
+.social-card-copy{min-width:0;display:flex;flex-direction:column;gap:5px}
+.social-card-copy b{font:11px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--ivory)}
+.social-card-copy small{font:9px/1.5 var(--sans);color:var(--muted)}
+.social-card-arrow{margin-left:auto;color:var(--gold);font-size:16px}
+.booking-box{background:#0B1B13;padding:27px;border:1px solid #ffffff1c}.booking-box h3{font-size:28px;font-weight:400;margin:0 0 8px}.booking-box>p{font:11px/1.7 var(--sans);color:var(--muted);margin:0 0 23px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}.field label{font:9px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}.field input,.field select,.field textarea{width:100%;background:#0F2B1D;border:1px solid #ffffff28;color:var(--ivory);padding:12px;font:12px var(--sans);outline:none;border-radius:0}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--gold)}.field textarea{min-height:85px;resize:vertical}.form-submit{margin-top:16px;width:100%;border:0;background:var(--gold);color:#102D20;padding:14px;font:10px var(--sans);letter-spacing:.16em;text-transform:uppercase}.form-result{display:none;margin-top:15px;padding:14px;border:1px solid #C7A45F77;background:#123725;color:#e8ddd2;font:11px/1.7 var(--sans);white-space:pre-wrap}.form-result button{margin-top:10px;background:transparent;border:1px solid var(--gold);color:var(--gold);padding:9px 12px;font:9px var(--sans);letter-spacing:.1em;text-transform:uppercase}.booking-note{font:9px/1.6 var(--sans);color:#92857e;margin-top:12px}
+.footer{padding:34px 0;border-top:1px solid var(--line);background:#061A11}.footer-inner{display:flex;align-items:center;justify-content:space-between;gap:20px}.footer-brand{font:16px var(--serif);letter-spacing:.16em}.footer-brand small{display:block;font:8px var(--sans);letter-spacing:.3em;color:var(--gold);margin-top:5px}.footer-meta{font:9px/1.8 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#938680;text-align:right}.placeholder-tag{display:inline-block;border:1px dashed #C7A45F66;color:#C7A45F;padding:6px 9px;font:8px var(--sans);letter-spacing:.12em;text-transform:uppercase}
+.age-gate{position:fixed;inset:0;z-index:100;background:#100d0df2;display:grid;place-items:center;padding:24px}.age-card{width:min(100%,480px);padding:38px;border:1px solid var(--gold);text-align:center;background:var(--panel)}.age-card .brand-mark{margin:0 auto 18px}.age-card h2{font-size:34px;font-weight:400;margin:12px 0}.age-card p{font:12px/1.8 var(--sans);color:var(--muted)}.age-actions{display:flex;justify-content:center;gap:10px;margin-top:22px;flex-wrap:wrap}.age-actions button{padding:12px 16px;border:1px solid var(--gold);background:var(--gold);color:#102D20;font:9px var(--sans);letter-spacing:.1em;text-transform:uppercase}.age-actions button.secondary{background:transparent;color:var(--ivory);border-color:#ffffff55}
+@media(max-width:900px){.navlinks{display:none;position:absolute;top:82px;left:0;right:0;background:#0B1B13;padding:22px 24px;flex-direction:column;align-items:flex-start;gap:19px}.navlinks.open{display:flex}.menu-toggle{display:block}.book-nav{display:none}.hero{min-height:740px;background-position:58% center}.hero:after{inset:12% 4% 9%}.section{padding:82px 0}.about-grid,.contact-grid{grid-template-columns:1fr;gap:48px}.founder-grid{grid-template-columns:repeat(2,1fr)}.image-frame img{height:420px}.space-grid{grid-template-columns:1fr}.space-main img{height:400px}.space-side img{height:230px}.menu-grid{grid-template-columns:repeat(2,1fr)}.section-head,.menu-intro{display:block}.section-head p,.menu-intro p{margin-top:20px}.footer-inner{align-items:flex-start;flex-direction:column}.footer-meta{text-align:left}}
+@media(max-width:560px){.social-grid{grid-template-columns:1fr}.social-card img{width:82px;height:82px;flex-basis:82px}.wrap{width:min(calc(100% - 34px),var(--max))}.nav{height:72px}.brand-mark{width:37px;height:37px}.brand-name{font-size:13px}.navlinks{top:72px}.hero{min-height:690px}.hero h1{font-size:58px}.hero-copy{font-size:12px}.hero-bottom{font-size:7px;letter-spacing:.12em}.principles{grid-template-columns:1fr}.principle{padding:18px}.image-frame{padding:0 20px 20px 0}.image-frame img{height:340px}.space-main img{height:300px}.space-side{gap:10px}.space-side img{height:155px}.space-caption{font-size:8px}.menu-grid{grid-template-columns:1fr}.founder-grid{grid-template-columns:1fr}.founder-card img{height:390px}.founder-body p:not(.founder-role){min-height:0}.menu-card{min-height:125px}.menu-intro{margin-bottom:26px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.booking-box{padding:20px}.age-card{padding:27px 20px}}
+
+.site-logo{display:block;object-fit:contain;background:#efe8df;border:1px solid var(--gold);border-radius:5px;padding:3px;box-shadow:0 5px 18px #0005}
+.site-logo-nav{width:54px;height:62px;flex:0 0 54px}
+.site-logo-gate{width:96px;height:112px;margin:0 auto 18px}
+.site-logo-footer{width:66px;height:78px;flex:0 0 66px}
+.footer-brand-wrap{display:flex;align-items:center;gap:14px}
+@media(max-width:560px){.site-logo-nav{width:45px;height:52px;flex-basis:45px}.site-logo-footer{width:58px;height:68px;flex-basis:58px}}
+
+
+/* THREE WORLD'S brand refresh: forest green, menu-inspired antique gold and warm ivory. */
+:root{--bg:#0B1B13;--panel:#0F2B1D;--panel2:#153A28;--wine:#1B563B;--wine2:#2A704D;--gold:#C7A45F;--ivory:#F0E8D8;--muted:#B8C6B9;--line:#FFFFFF24}
+html,body{background-color:var(--bg)}
+body{background-image:radial-gradient(ellipse at 15% 0%,#17432B22 0%,transparent 48%),radial-gradient(ellipse at 90% 45%,#153B2920 0%,transparent 45%)}
+.topbar{background:linear-gradient(180deg,#06170FEF 0%,#0B1B13D9 72%,transparent 100%)}
+.navlinks{color:#E7E6D9}
+.hero{background-color:#06180F;background-image:linear-gradient(90deg,#06180FEF 0%,#06180FBB 43%,#06180F30 100%),linear-gradient(0deg,var(--bg),transparent 36%),url('./images/rooftop-cocktail.jpg')}
+.founders{background:#0B281B}
+.founder-card{background:#0B1B13;border-color:#C7A45F55}
+.founder-visual{background:#0F2B1D;isolation:isolate}
+.founder-visual:before{z-index:0;filter:blur(12px) brightness(.48) saturate(.58);opacity:.95}
+.founder-visual:after{z-index:1;background:linear-gradient(180deg,#0B1B1318,#0B1B1399)}
+.founder-visual span{z-index:2}
+.space{background:#0D281A}
+.menu-section,.about,.contact{background:var(--panel)}
+.menu-card,.booking-box,.social-card{background:#0B1B13}
+.field input,.field select,.field textarea{background:#123725}
+.navlinks.open{background:#0B281B}
+.site-logo{background:#F0E8D8;border:1px solid #C7A45F;border-radius:5px;padding:3px;object-fit:contain;box-shadow:0 5px 18px #0005}
+.site-logo-nav{width:54px;height:62px;flex:0 0 54px}
+.site-logo-gate{width:96px;height:112px;margin:0 auto 18px}
+.site-logo-footer{width:66px;height:78px;flex:0 0 66px}
+.footer{background:#061A11}
+.age-gate{background:#06180FF2}
+.age-card{background:#0F2B1D}
+@media(max-width:560px){.site-logo-nav{width:45px;height:52px;flex-basis:45px}.site-logo-footer{width:58px;height:68px;flex-basis:58px}}
+
+</style>
+</head>
+<body>
+<!-- AGE NOTICE: adult-oriented venue. Do not remove without checking applicable local requirements. -->
+<div class="age-gate" id="ageGate" role="dialog" aria-modal="true" aria-labelledby="ageTitle">
+  <div class="age-card">
+    <img class="site-logo site-logo-gate" src="images/three-worlds-logo.png" alt="Logo THREE WORLD'S">
+    <div class="eyebrow">THREE WORLD'S BAR · LONG HẢI</div>
+    <h2 id="ageTitle" data-i18n="ageTitle">Bạn đã đủ 18 tuổi?</h2>
+    <p data-i18n="ageText">Website giới thiệu không gian bar dành cho khách trưởng thành. Vui lòng xác nhận độ tuổi trước khi tiếp tục.</p>
+    <div class="age-actions">
+      <button type="button" id="ageYes" data-i18n="ageYes">Tôi đã đủ 18 tuổi</button>
+      <button type="button" class="secondary" id="ageNo" data-i18n="ageNo">Tôi chưa đủ 18 tuổi</button>
+    </div>
+  </div>
+</div>
+<header class="topbar"><div class="wrap nav">
+  <a class="brand" href="#home" aria-label="THREE WORLD'S BAR home"><img class="site-logo site-logo-nav" src="images/three-worlds-logo.png" alt="Logo THREE WORLD'S"><span class="brand-name">THREE WORLD'S<small>BAR · EST. 2025</small></span></a>
+  <nav class="navlinks" id="navLinks"><a href="#story" data-i18n="navStory">Câu chuyện</a><a href="#space" data-i18n="navSpace">Không gian</a><a href="#founders" data-i18n="navFounders">Founders</a><a href="#menu" data-i18n="navMenu">Menu</a><a href="#contact" data-i18n="navContact">Liên hệ</a></nav>
+  <div class="navright"><button class="lang" id="langToggle" type="button">EN</button><a class="book-nav" href="#contact" data-i18n="navBook">Đặt bàn</a><button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu">☰</button></div>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap"><div class="hero-content">
+  <div class="hero-est" data-i18n="heroEyebrow">PRIVATE ROOFTOP BAR · LONG HẢI</div>
+  <h1>Your third<br><em>world.</em></h1>
+  <p class="hero-copy" data-i18n="heroCopy">Một thế giới riêng để tạm gác nhịp sống thường ngày, thưởng thức những khoảnh khắc có gu và nạp lại cảm xúc của chính mình.</p>
+  <div class="hero-actions"><a class="btn gold" href="#story" data-i18n="heroExplore">Khám phá thế giới của bạn</a><a class="btn" href="#menu" data-i18n="heroMenu">Khám phá menu</a></div>
+</div></div><div class="wrap hero-bottom"><span>YOUR THIRD WORLD — WHERE FEELINGS RECHARGE</span><span>18:00 — TILL LATE</span></div></section>
+<section class="section about" id="story"><div class="wrap">
+  <div class="about-grid"><div class="image-frame"><img loading="lazy" decoding="async" src="images/bar-wide.jpg" alt="Quầy bar THREE WORLD’S với hệ kệ rượu và ánh sáng ấm"></div>
+  <div class="about-copy"><div class="eyebrow" data-i18n="storyEyebrow">01 / OUR STORY</div><h2 data-i18n="storyTitle">A world of<br><span class="serif-italic">your own.</span></h2>
+  <p class="lead" data-i18n="storyLead">Your third world — where feelings recharge.</p>
+  <p data-i18n="storyP1">Hành trình của Three World's bắt đầu vào năm 2025, từ niềm đam mê văn hóa cocktail của những người anh em và mong muốn đưa trải nghiệm thưởng thức chỉn chu, giàu cảm xúc đến gần hơn với người dân Long Hải.</p>
+  <p data-i18n="storyP2">Sau lần thay áo mới vào tháng 12/2025, tháng 8/2026 đánh dấu bước chuyển mình thành một Private Rooftop Bar. Tách biệt khỏi nhịp phố bên dưới, nơi đây được giữ lại như một thế giới khác — kín đáo, sâu lắng, đủ chill nhưng vẫn tràn đầy năng lượng.</p>
+  <p data-i18n="storyP3">Gia đình là thế giới của yêu thương và trách nhiệm. Công việc, xã hội là thế giới của nỗ lực và va chạm. Three World's là khoảng riêng ở giữa — nơi bạn có thể chậm lại, là chính mình và trở về với hai thế giới còn lại trong trạng thái trọn vẹn hơn.</p>
+  </div></div>
+  <div class="principles"><div class="principle"><b>01</b><span data-i18n="principle1">Privacy · Sự riêng tư</span></div><div class="principle"><b>02</b><span data-i18n="principle2">Craft · Sự chỉn chu</span></div><div class="principle"><b>03</b><span data-i18n="principle3">Feeling · Cảm xúc</span></div></div>
+</div></section>
+<section class="section founders" id="founders"><div class="wrap">
+  <div class="section-head"><div><div class="eyebrow" data-i18n="foundersEyebrow">02 / THE PEOPLE BEHIND THE WORLD</div><h2 data-i18n="foundersTitle">Our <span class="serif-italic">founders.</span></h2></div><p data-i18n="foundersLead">Three individuals. One shared vision. Mỗi người một vai trò, cùng góp phần tạo nên thế giới thứ ba tại Long Hải.</p></div>
+  <div class="founder-grid">
+    <article class="founder-card"><div class="founder-visual" role="img" aria-label="Hình nền không gian bar được làm mờ, chưa hiển thị chân dung Founder Văn Dương"><span data-i18n="founderPortraitPending">Chân dung sẽ cập nhật</span></div><div class="founder-body"><span class="eyebrow">FOUNDER</span><h3>VĂN DƯƠNG</h3><p class="founder-role" data-i18n="founderRoleInvest">Investment &amp; Development</p><p data-i18n="founderVan">Phụ trách định hướng đầu tư và phát triển, góp phần xây dựng nền tảng cho hành trình của THREE WORLD’S.</p></div></article>
+    <article class="founder-card"><div class="founder-visual" role="img" aria-label="Hình nền không gian bar được làm mờ, chưa hiển thị chân dung Founder Huỳnh Tiền"><span data-i18n="founderPortraitPending">Chân dung sẽ cập nhật</span></div><div class="founder-body"><span class="eyebrow">FOUNDER</span><h3>HUỲNH TIỀN</h3><p class="founder-role" data-i18n="founderRoleInvest">Investment &amp; Development</p><p data-i18n="founderTien">Cùng tham gia đầu tư và phát triển, đồng hành trong việc định hình và mở rộng hành trình thương hiệu.</p></div></article>
+    <article class="founder-card"><img loading="lazy" decoding="async" src="images/minh-hieu.jpg" alt="Minh Hiếu tại quầy bar THREE WORLD'S"><div class="founder-body"><span class="eyebrow">FOUNDER</span><h3>MINH HIẾU</h3><p class="founder-role" data-i18n="founderRoleManager">Bar Manager · Operations &amp; Brand Image</p><p data-i18n="founderHieu">Phụ trách vận hành hoạt động bar, xây dựng hình ảnh và chăm chút trải nghiệm thương hiệu trong từng chi tiết.</p></div></article>
+  </div>
+  <div class="founder-closing"><h3 data-i18n="foundersClosing">A shared vision, brought to life.</h3><p data-i18n="foundersClosingCopy">Ba vai trò, một tinh thần chung. THREE WORLD’S được tạo nên từ sự đồng hành, những nỗ lực và niềm tin vào giá trị của một thế giới riêng — nơi mỗi người có thể tìm lại cảm xúc của chính mình.</p></div>
+</div></section>
+<section class="section space" id="space"><div class="wrap"><div class="section-head"><div><div class="eyebrow" data-i18n="spaceEyebrow">02 / THE SPACE</div><h2 data-i18n="spaceTitle">Step away.<br><span class="serif-italic">Feel more.</span></h2></div><p data-i18n="spaceCopy">Một rooftop có mái che với sức chứa khoảng 25–30 khách, được định hình như một điểm hẹn riêng tư để tận hưởng cocktail, âm nhạc và những cuộc trò chuyện vừa đủ gần.</p></div>
+  <div class="space-grid"><div class="space-main"><img loading="lazy" decoding="async" src="images/rooftop-cocktail.jpg" alt="Không gian rooftop THREE WORLD’S vào buổi tối"><div class="space-caption"><strong data-i18n="spaceCaption1">Không gian rooftop riêng tư</strong><span>01 / 03</span></div></div><div class="space-side"><img loading="lazy" decoding="async" src="images/bar-shelves.jpg" alt="Khu vực trưng bày chai rượu tại quầy bar"><img loading="lazy" decoding="async" src="images/cocktails-food.jpg" alt="Cocktail và đồ ăn tại THREE WORLD’S BAR"></div></div>
+</div></section>
+<section class="section menu-section" id="menu"><div class="wrap"><div class="menu-intro"><div><div class="eyebrow" data-i18n="menuEyebrow">04 / THE MENU</div><h2 class="section-head" style="display:block;margin:13px 0 0"><span data-i18n="menuTitle">A taste for<br><i class="serif-italic">every mood.</i></span></h2></div><p data-i18n="menuCopy">Từ những sáng tạo mang dấu ấn riêng đến các lựa chọn quen thuộc, menu của Three World's được thiết kế để đồng hành cùng nhiều sắc thái của một buổi tối.</p></div>
+  <div class="menu-toolbar" id="menuFilters" aria-label="Menu categories">
+    <button class="filter active" data-category="all" data-i18n="allMenu">Tất cả</button>
+    <button class="filter" data-category="signature">Signature</button><button class="filter" data-category="classic">Classic</button><button class="filter" data-category="shots">Shot</button><button class="filter" data-category="beer">Beer</button><button class="filter" data-category="soft" data-i18n="softMenu">Nước ép & nước ngọt</button><button class="filter" data-category="food" data-i18n="foodMenu">Đồ ăn</button>
+    <input class="menu-search" id="menuSearch" type="search" placeholder="Tìm món / Search menu" aria-label="Search menu">
+  </div>
+  <div class="menu-grid" id="menuGrid"></div><div class="menu-empty" id="menuEmpty" data-i18n="noResults">Không tìm thấy món phù hợp.</div>
+  <p class="menu-note" data-i18n="menuNote">Giá được thể hiện theo menu tháng 12/2026. Vui lòng liên hệ quán để xác nhận thông tin trước khi ghé thăm.</p>
+</div></section>
+<section class="experience"><div class="eyebrow">THREE WORLD'S PHILOSOPHY</div><blockquote data-i18n="quote">“Có những lúc ta không cần đi đâu thật xa. Chỉ cần tìm thấy một thế giới đủ riêng để cảm xúc được nghỉ ngơi.”</blockquote><p>Your third world — where feelings recharge</p></section>
+<section class="section contact" id="contact"><div class="wrap"><div class="contact-grid"><div class="contact-info"><div class="eyebrow" data-i18n="contactEyebrow">05 / FIND YOUR WAY</div><h2 data-i18n="contactTitle">We saved<br><span class="serif-italic">you a place.</span></h2><p data-i18n="contactCopy">Không bắt buộc đặt bàn trước. Tuy nhiên, nếu bạn muốn chủ động chọn thời gian và số lượng khách, Three World's luôn vui lòng tiếp nhận yêu cầu đặt chỗ.</p>
+  <div class="info-row"><strong data-i18n="addressLabel">Địa chỉ</strong><span>Ba Tháng Hai, Long Hải, Bà Rịa – Vũng Tàu</span></div>
+  <div class="info-row"><strong data-i18n="hoursLabel">Giờ hoạt động</strong><span>18:00 — Till Late</span></div>
+  <div class="info-row"><strong data-i18n="phoneLabel">Hotline</strong><span><a href="tel:+84933026860">0933 026 860</a></span></div>
+  <div class="contact-actions"><a class="btn gold" href="https://zalo.me/0933026860" target="_blank" rel="noopener" data-i18n="zaloBtn">Nhắn Zalo</a><a class="btn" href="tel:+84933026860" data-i18n="callBtn">Gọi hotline</a><a class="btn" href="https://maps.app.goo.gl/W9EA6ARwT26AzqLWA" target="_blank" rel="noopener" data-i18n="mapsBtn">Chỉ đường Google Maps</a></div>
+  <div class="social-follow">
+    <div class="social-heading"><strong data-i18n="socialTitle">Stay connected</strong><span data-i18n="socialHint">Quét mã QR hoặc chạm vào từng thẻ để theo dõi THREE WORLD'S.</span></div>
+    <div class="social-grid">
+      <a class="social-card" href="https://www.facebook.com/share/1AENFsMe7V/?mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="Follow THREE WORLD'S BAR on Facebook"><img loading="lazy" decoding="async" src="images/facebook-qr.png" alt="Mã QR Facebook THREE WORLD'S BAR"><span class="social-card-copy"><b>Facebook</b><small>Follow our world</small></span><span class="social-card-arrow" aria-hidden="true">↗</span></a>
+      <a class="social-card" href="https://www.tiktok.com/@threeworldscoffeebar72?_r=1&amp;_t=ZS-9CCBrTpv51k" target="_blank" rel="noopener" aria-label="Follow THREE WORLD'S BAR on TikTok"><img loading="lazy" decoding="async" src="images/tiktok-qr.png" alt="Mã QR TikTok THREE WORLD'S BAR"><span class="social-card-copy"><b>TikTok</b><small>Follow our world</small></span><span class="social-card-arrow" aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+  </div>
+  <div class="booking-box"><h3 data-i18n="bookingTitle">Reserve a moment.</h3><p data-i18n="bookingCopy">Gửi yêu cầu đặt bàn. Nhân viên sẽ liên hệ xác nhận lại với bạn qua điện thoại hoặc Zalo.</p>
+    <form id="bookingForm"><div class="form-grid">
+      <div class="field"><label for="guestName" data-i18n="formName">Họ và tên</label><input id="guestName" name="guestName" required placeholder="Tên của bạn"></div>
+      <div class="field"><label for="guestPhone" data-i18n="formPhone">Số điện thoại</label><input id="guestPhone" name="guestPhone" type="tel" required placeholder="09xx xxx xxx"></div>
+      <div class="field"><label for="visitDate" data-i18n="formDate">Ngày đến</label><input id="visitDate" name="visitDate" type="date" required></div>
+      <div class="field"><label for="visitTime" data-i18n="formTime">Giờ đến</label><input id="visitTime" name="visitTime" type="time" required value="19:00"></div>
+      <div class="field"><label for="guestCount" data-i18n="formGuests">Số lượng khách</label><select id="guestCount" name="guestCount" required><option value="1">1</option><option value="2" selected>2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7–10">7–10</option><option value="11–15">11–15</option><option value="16–20">16–20</option><option value="21–30">21–30</option></select></div>
+      <div class="field"><label for="contactMethod" data-i18n="formMethod">Cách liên hệ</label><select id="contactMethod" name="contactMethod"><option value="Zalo">Zalo</option><option value="Điện thoại">Điện thoại / Phone</option></select></div>
+      <div class="field full"><label for="guestNote" data-i18n="formNote">Ghi chú</label><textarea id="guestNote" name="guestNote" placeholder="Yêu cầu thêm (không bắt buộc)"></textarea></div>
+    </div><button class="form-submit" type="submit" data-i18n="formSubmit">Tạo yêu cầu đặt bàn</button></form>
+    <div class="form-result" id="formResult" aria-live="polite"></div>
+    <div class="booking-note" data-i18n="bookingNote">Lưu ý: Đây là yêu cầu đặt bàn, chưa phải xác nhận cuối cùng. Quán sẽ xác nhận tình trạng chỗ qua Zalo hoặc điện thoại. Form demo hiện tạo nội dung yêu cầu trên trình duyệt, chưa gửi dữ liệu về máy chủ.</div>
+  </div></div></div></section>
+</main>
+<footer class="footer"><div class="wrap footer-inner"><div class="footer-brand-wrap"><img class="site-logo site-logo-footer" src="images/three-worlds-logo.png" alt="Logo chính thức THREE WORLD'S"><div class="footer-brand">THREE WORLD'S<small>BAR · EST. 2025</small></div></div><div class="footer-meta">YOUR THIRD WORLD — WHERE FEELINGS RECHARGE<br>BA THÁNG HAI · LONG HẢI · 18:00 — TILL LATE<br>© 2026 THREE WORLD'S BAR</div></div></footer>
+<script>
+// MENU DATA — edit item names, ingredients and prices in this array when the menu changes.
+const menuItems = [
+{c:'signature',n:'THREE WORLD’S SLING',i:'Gin, Whisky, Cointreau, Bitter, Grenadine, Pineapple, Lemon, Pomegranate',p:109000},
+{c:'signature',n:'DÂU LẮC XÍ MUỘI',i:'Infused Vodka, Triple Sec, Strawberry Jam, Lemon',p:109000},
+{c:'signature',n:'KẸO DỪA BẾN TRE',i:'Whisky, Rum, Malibu, Coconut Cream',p:109000},
+{c:'signature',n:'SURFING ON ĐINH CÔ',i:'Absinthe, Curacao, Cream, Dinh Co Saline',p:109000},
+{c:'signature',n:'BA THẾ GIỚI',i:'Jägermeister, Cointreau, Orange, Grenadine',p:109000},
+{c:'signature',n:'CÔ TIÊN LONG HẢI',i:'Rum, Tequila, Vodka, Cointreau, Campari, Absinthe, Lemon',p:109000},
+{c:'signature',n:'MOCOPOLITAN',i:'Vodka, Triple Sec, Pomegranate, Raspberry, Lemon',p:109000},
+{c:'classic',n:'OLD FASHIONED',i:'Whisky, Bitter, Sugar',p:99000},
+{c:'classic',n:'GODFATHER',i:'Scotch Whisky, Amaretto',p:99000},
+{c:'classic',n:'NEGRONI',i:'Gin, Sweet Vermouth, Campari',p:99000},
+{c:'classic',n:'MARTINI',i:'Vodka / Gin, Vermouth',p:99000},
+{c:'classic',n:'MARGARITA',i:'Tequila, Cointreau, Lemon, Sugar',p:99000},
+{c:'classic',n:'MAI TAI',i:'Rum, Triple Sec, Orgeat, Juice, Lemon',p:99000},
+{c:'classic',n:'MOJITO',i:'Rum, Sugar, Mint, Lemon, Soda',p:99000},
+{c:'classic',n:'GIN TONIC',i:'Gin, Tonic, Lemon',p:99000},
+{c:'classic',n:'BRANDY ALEXANDER',i:'Brandy, Amaretto, Cream',p:99000},
+{c:'classic',n:'PINK LADY',i:'Gin, Cointreau, Egg, Lemon, Grenadine',p:99000},
+{c:'classic',n:'PS: I LOVE YOU',i:'Dark Rum, Kahlua, Baileys, Amaretto, Cream',p:99000},
+{c:'classic',n:'PIÑA COLADA',i:'Rum, Malibu, Pineapple, Coconut, Lemon',p:99000},
+{c:'classic',n:'WHISKY SOUR',i:'Whisky, Egg, Lemon, Sugar',p:99000},
+{c:'classic',n:'BLUE HAWAII',i:'Rum, Blue Curacao, Malibu, Pineapple',p:99000},
+{c:'classic',n:'LONG ISLAND ICE TEA',i:'Rum, Gin, Vodka, Tequila, Cointreau, Coke',p:99000},
+{c:'classic',n:'DAIQUIRI',i:'Rum, Sugar, Lemon',p:99000},
+{c:'classic',n:'TEQUILA SUNRISE',i:'Tequila, Orange, Grenadine',p:99000},
+{c:'shots',n:'B52',i:'Kahlua, Baileys, Cointreau',p:59000},
+{c:'shots',n:'B53',i:'Kahlua, Baileys, Vodka',p:59000},
+{c:'shots',n:'B54',i:'Kahlua, Baileys, Amaretto',p:59000},
+{c:'shots',n:'B55',i:'Kahlua, Baileys, Absinthe',p:69000},
+{c:'shots',n:'MONKEY BRAIN',i:'Midori, Baileys, Vodka, Grenadine, Lemon',p:69000},
+{c:'shots',n:'FALLEN FROGGY',i:'Midori, Baileys, Grenadine',p:69000},
+{c:'shots',n:'JÄGERBOMB',i:'Jägermeister, Red Bull',p:69000},
+{c:'shots',n:'JACK & COKE',i:'Jack Daniel’s, Coke',p:69000},
+{c:'shots',n:'RAINBOW SHOT',i:'Secret Ingredient',p:179000},
+{c:'beer',n:'CORONA EXTRA',i:'Bottle',p:59000},
+{c:'beer',n:'1664 BLANC',i:'Bottle',p:59000},
+{c:'beer',n:'BUDWEISER BUDVAR',i:'Bottle',p:89000},
+{c:'beer',n:'HEINEKEN',i:'Bottle',p:49000},
+{c:'beer',n:'TIGER CRYSTAL',i:'Bottle',p:49000},
+{c:'beer',n:'RIO',i:'Bottle',p:99000},
+{c:'beer',n:'STRONGBOW',i:'Bottle',p:39000},
+{c:'beer',n:'HOEGAARDEN',i:'Can',p:39000},
+{c:'beer',n:'BUDWEISER',i:'Can',p:39000},
+{c:'beer',n:'1664 BLANC',i:'Can',p:39000},
+{c:'soft',n:'PINEAPPLE JUICE',i:'Nước ép thơm',p:49000},
+{c:'soft',n:'RED APPLE JUICE',i:'Nước ép táo',p:49000},
+{c:'soft',n:'WATERMELON JUICE',i:'Nước ép dưa hấu',p:49000},
+{c:'soft',n:'CARROT JUICE',i:'Nước ép cà rốt',p:49000},
+{c:'soft',n:'ORANGE JUICE',i:'Nước ép cam',p:49000},
+{c:'soft',n:'COKE',i:'Coca-Cola',p:49000},
+{c:'soft',n:'LEMON SODA',i:'Soda chanh',p:49000},
+{c:'soft',n:'TONIC & LIME',i:'Tonic chanh tươi',p:49000},
+{c:'food',n:'PHÔ MAI SỢI',i:'',p:49000},
+{c:'food',n:'HẠT ĐIỀU',i:'',p:49000},
+{c:'food',n:'KHÔ GÀ',i:'',p:49000},
+{c:'food',n:'MỰC TẨM',i:'',p:59000},
+{c:'food',n:'KHÔ BÒ',i:'',p:59000},
+{c:'food',n:'KHOAI TÂY CHIÊN',i:'',p:59000},
+{c:'food',n:'SET COLD CUT',i:'',p:99000}
+];
+const copy = {
+vi:{ageTitle:'Bạn đã đủ 18 tuổi?',ageText:'Website giới thiệu không gian bar dành cho khách trưởng thành. Vui lòng xác nhận độ tuổi trước khi tiếp tục.',ageYes:'Tôi đã đủ 18 tuổi',ageNo:'Tôi chưa đủ 18 tuổi',navStory:'Câu chuyện',navSpace:'Không gian',navFounders:'Đội ngũ sáng lập',navMenu:'Menu',navContact:'Liên hệ',navBook:'Đặt bàn',heroEyebrow:'PRIVATE ROOFTOP BAR · LONG HẢI',heroCopy:'Một thế giới riêng để tạm gác nhịp sống thường ngày, thưởng thức những khoảnh khắc có gu và nạp lại cảm xúc của chính mình.',heroExplore:'Khám phá thế giới của bạn',heroMenu:'Khám phá menu',storyEyebrow:'01 / OUR STORY',storyTitle:'A world of<br><span class="serif-italic">your own.</span>',storyLead:'Your third world — where feelings recharge.',storyP1:'Hành trình của Three World\'s bắt đầu vào năm 2025, từ niềm đam mê văn hóa cocktail của những người anh em và mong muốn đưa trải nghiệm thưởng thức chỉn chu, giàu cảm xúc đến gần hơn với người dân Long Hải.',storyP2:'Sau lần thay áo mới vào tháng 12/2025, tháng 8/2026 đánh dấu bước chuyển mình thành một Private Rooftop Bar. Tách biệt khỏi nhịp phố bên dưới, nơi đây được giữ lại như một thế giới khác — kín đáo, sâu lắng, đủ chill nhưng vẫn tràn đầy năng lượng.',storyP3:'Gia đình là thế giới của yêu thương và trách nhiệm. Công việc, xã hội là thế giới của nỗ lực và va chạm. Three World\'s là khoảng riêng ở giữa — nơi bạn có thể chậm lại, là chính mình và trở về với hai thế giới còn lại trong trạng thái trọn vẹn hơn.',principle1:'Privacy · Sự riêng tư',principle2:'Craft · Sự chỉn chu',principle3:'Feeling · Cảm xúc',foundersEyebrow:'02 / THE PEOPLE BEHIND THE WORLD',foundersTitle:'Những người <span class="serif-italic">sáng lập.</span>',foundersLead:'Ba con người. Một tầm nhìn chung. Mỗi người một vai trò, cùng góp phần tạo nên thế giới thứ ba tại Long Hải.',founderRoleInvest:'Đầu tư & phát triển',founderRoleManager:'Quản lý bar · Vận hành & hình ảnh thương hiệu',founderVan:'Phụ trách định hướng đầu tư và phát triển, góp phần xây dựng nền tảng cho hành trình của THREE WORLD’S.',founderTien:'Cùng tham gia đầu tư và phát triển, đồng hành trong việc định hình và mở rộng hành trình thương hiệu.',founderHieu:'Phụ trách vận hành hoạt động bar, xây dựng hình ảnh và chăm chút trải nghiệm thương hiệu trong từng chi tiết.',founderPortraitPending:'Chân dung sẽ cập nhật',foundersClosing:'Một tầm nhìn chung, được hiện thực hóa.',foundersClosingCopy:'Ba vai trò, một tinh thần chung. THREE WORLD’S được tạo nên từ sự đồng hành, những nỗ lực và niềm tin vào giá trị của một thế giới riêng — nơi mỗi người có thể tìm lại cảm xúc của chính mình.',spaceEyebrow:'03 / THE SPACE',spaceTitle:'Step away.<br><span class="serif-italic">Feel more.</span>',spaceCopy:'Một rooftop có mái che với sức chứa khoảng 25–30 khách, được định hình như một điểm hẹn riêng tư để tận hưởng cocktail, âm nhạc và những cuộc trò chuyện vừa đủ gần.',spaceCaption1:'Không gian rooftop riêng tư',menuEyebrow:'04 / THE MENU',menuTitle:'A taste for<br><i class="serif-italic">every mood.</i>',menuCopy:'Từ những sáng tạo mang dấu ấn riêng đến các lựa chọn quen thuộc, menu của Three World\'s được thiết kế để đồng hành cùng nhiều sắc thái của một buổi tối.',allMenu:'Tất cả',softMenu:'Nước ép & nước ngọt',foodMenu:'Đồ ăn',noResults:'Không tìm thấy món phù hợp.',menuNote:'Giá được thể hiện theo menu tháng 12/2026. Vui lòng liên hệ quán để xác nhận thông tin trước khi ghé thăm.',quote:'“Có những lúc ta không cần đi đâu thật xa. Chỉ cần tìm thấy một thế giới đủ riêng để cảm xúc được nghỉ ngơi.”',contactEyebrow:'05 / FIND YOUR WAY',contactTitle:'We saved<br><span class="serif-italic">you a place.</span>',contactCopy:'Không bắt buộc đặt bàn trước. Tuy nhiên, nếu bạn muốn chủ động chọn thời gian và số lượng khách, Three World\'s luôn vui lòng tiếp nhận yêu cầu đặt chỗ.',addressLabel:'Địa chỉ',hoursLabel:'Giờ hoạt động',phoneLabel:'Hotline',zaloBtn:'Nhắn Zalo',callBtn:'Gọi hotline',mapsBtn:'Chỉ đường Google Maps',socialTitle:'Kết nối cùng THREE WORLD’S',socialHint:'Quét mã QR hoặc chạm vào từng thẻ để theo dõi chúng tôi',bookingTitle:'Reserve a moment.',bookingCopy:'Gửi yêu cầu đặt bàn. Nhân viên sẽ liên hệ xác nhận lại với bạn qua điện thoại hoặc Zalo.',formName:'Họ và tên',formPhone:'Số điện thoại',formDate:'Ngày đến',formTime:'Giờ đến',formGuests:'Số lượng khách',formMethod:'Cách liên hệ',formNote:'Ghi chú',formSubmit:'Tạo yêu cầu đặt bàn',bookingNote:'Lưu ý: Đây là yêu cầu đặt bàn, chưa phải xác nhận cuối cùng. Quán sẽ xác nhận tình trạng chỗ qua Zalo hoặc điện thoại. Form demo hiện tạo nội dung yêu cầu trên trình duyệt, chưa gửi dữ liệu về máy chủ.'},
+en:{ageTitle:'Are you 18 or older?',ageText:'This website introduces a bar venue intended for adult guests. Please confirm your age to continue.',ageYes:'I am 18 or older',ageNo:'I am under 18',navStory:'Our story',navSpace:'The space',navFounders:'Founders',navMenu:'Menu',navContact:'Contact',navBook:'Reserve',heroEyebrow:'PRIVATE ROOFTOP BAR · LONG HẢI',heroCopy:'A world of your own — step away from the everyday rhythm, enjoy thoughtful moments and recharge your feelings.',heroExplore:'Discover your third world',heroMenu:'Explore the menu',storyEyebrow:'01 / OUR STORY',storyTitle:'A world of<br><span class="serif-italic">your own.</span>',storyLead:'Your third world — where feelings recharge.',storyP1:'Three World\'s began in 2025, inspired by a shared passion for cocktail culture and a simple wish: to bring thoughtful, emotion-led drinking experiences closer to the people of Long Hải.',storyP2:'After a refreshed identity in December 2025, August 2026 marked a new chapter as a fully private Rooftop Bar. Set apart from the streets below, this is a different world — intimate, understated, relaxed, yet full of energy.',storyP3:'The first world is family, filled with love and responsibility. The second is work and society, where we strive and keep pace. Three World\'s is the space in between — a place to slow down, be yourself and return to those two worlds feeling more whole.',principle1:'Privacy · A sense of ease',principle2:'Craft · Thoughtful details',principle3:'Feeling · Emotional moments',foundersEyebrow:'02 / THE PEOPLE BEHIND THE WORLD',foundersTitle:'Our <span class="serif-italic">founders.</span>',foundersLead:'Three individuals. One shared vision. Each brings a distinct role to the world we are building in Long Hải.',founderRoleInvest:'Investment & Development',founderRoleManager:'Bar Manager · Operations & Brand Image',founderVan:'Leads investment direction and development, helping build the foundation for THREE WORLD\'S journey.',founderTien:'Contributes to investment and development, helping shape and grow the brand journey.',founderHieu:'Leads bar operations, brand imagery and the details that shape the guest experience.',founderPortraitPending:'Portrait to be added',foundersClosing:'A shared vision, brought to life.',foundersClosingCopy:'Three roles, one shared spirit. THREE WORLD\'S is shaped by collaboration, effort and a belief in having a world of your own — a place to reconnect with how you feel.',spaceEyebrow:'03 / THE SPACE',spaceTitle:'Step away.<br><span class="serif-italic">Feel more.</span>',spaceCopy:'A covered rooftop for approximately 25–30 guests, shaped as an intimate place to enjoy cocktails, music and conversations that feel close.',spaceCaption1:'An intimate rooftop setting',menuEyebrow:'04 / THE MENU',menuTitle:'A taste for<br><i class="serif-italic">every mood.</i>',menuCopy:'From creations with a local point of view to familiar favourites, the Three World\'s menu is made to accompany every shade of the evening.',allMenu:'All',softMenu:'Juices & soft drinks',foodMenu:'Food',noResults:'No matching items found.',menuNote:'Prices are shown according to the December 2026 menu. Please contact the bar to confirm details before visiting.',quote:'“Sometimes, you do not need to go far. You only need a world of your own, where your feelings can rest.”',contactEyebrow:'05 / FIND YOUR WAY',contactTitle:'We saved<br><span class="serif-italic">you a place.</span>',contactCopy:'Advance booking is not required. If you would like to plan your visit and party size, we will be happy to receive your reservation request.',addressLabel:'Location',hoursLabel:'Opening hours',phoneLabel:'Hotline',zaloBtn:'Message on Zalo',callBtn:'Call hotline',mapsBtn:'Get directions on Google Maps',socialTitle:'Stay connected with THREE WORLD’S',socialHint:'Scan a QR code or tap a card to follow us',bookingTitle:'Reserve a moment.',bookingCopy:'Send a table request. Our team will contact you by phone or Zalo to confirm availability.',formName:'Full name',formPhone:'Phone number',formDate:'Visit date',formTime:'Arrival time',formGuests:'Number of guests',formMethod:'Preferred contact',formNote:'Notes',formSubmit:'Create booking request',bookingNote:'Please note: this is a reservation request, not a final confirmation. The bar will confirm availability via Zalo or phone. This demo form creates a request message in your browser; it does not send data to a server.'}
+};
+let currentLang='vi';let activeCategory='all';
+function money(v){return new Intl.NumberFormat('vi-VN').format(v)+'đ'}
+function renderMenu(){const q=document.getElementById('menuSearch').value.trim().toLowerCase();const list=menuItems.filter(x=>(activeCategory==='all'||x.c===activeCategory)&&(`${x.n} ${x.i}`.toLowerCase().includes(q)));const grid=document.getElementById('menuGrid');grid.innerHTML=list.map(x=>`<article class="menu-card"><div class="menu-card-top"><h3>${x.n}</h3><span class="price">${money(x.p)}</span></div><div class="ingredients">${x.i||'&nbsp;'}</div></article>`).join('');document.getElementById('menuEmpty').style.display=list.length?'none':'block'}
+function setLang(lang){currentLang=lang;document.documentElement.lang=lang;document.querySelectorAll('[data-i18n]').forEach(el=>{const k=el.dataset.i18n;if(copy[lang][k])el.innerHTML=copy[lang][k]});document.getElementById('langToggle').textContent=lang==='vi'?'EN':'VI';document.getElementById('menuSearch').placeholder=lang==='vi'?'Tìm món / Search menu':'Search menu / Tìm món';}
+document.getElementById('langToggle').addEventListener('click',()=>setLang(currentLang==='vi'?'en':'vi'));
+document.getElementById('menuFilters').addEventListener('click',e=>{const b=e.target.closest('button[data-category]');if(!b)return;document.querySelectorAll('.filter').forEach(x=>x.classList.remove('active'));b.classList.add('active');activeCategory=b.dataset.category;renderMenu()});
+document.getElementById('menuSearch').addEventListener('input',renderMenu);renderMenu();
+document.getElementById('menuToggle').addEventListener('click',()=>document.getElementById('navLinks').classList.toggle('open'));
+document.querySelectorAll('.navlinks a').forEach(a=>a.addEventListener('click',()=>document.getElementById('navLinks').classList.remove('open')));
+// Demo age confirmation. The visitor's choice is stored only for this browser session.
+const gate=document.getElementById('ageGate');document.getElementById('ageYes').addEventListener('click',()=>{sessionStorage.setItem('twb_age_confirmed','yes');gate.style.display='none'});document.getElementById('ageNo').addEventListener('click',()=>{gate.innerHTML='<div class="age-card"><h2>Thank you</h2><p>Website này dành cho khách trưởng thành.</p></div>'});if(sessionStorage.getItem('twb_age_confirmed')==='yes')gate.style.display='none';
+// The static demo prepares a message for Zalo; it does not submit to a booking server.
+document.getElementById('bookingForm').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.currentTarget);const msg=`THREE WORLD'S BAR — YÊU CẦU ĐẶT BÀN\nHọ tên: ${f.get('guestName')}\nSố điện thoại: ${f.get('guestPhone')}\nNgày: ${f.get('visitDate')}\nGiờ: ${f.get('visitTime')}\nSố khách: ${f.get('guestCount')}\nLiên hệ qua: ${f.get('contactMethod')}\nGhi chú: ${f.get('guestNote')||'Không có'}`;const box=document.getElementById('formResult');box.style.display='block';box.textContent=msg;const cp=document.createElement('button');cp.type='button';cp.textContent=currentLang==='vi'?'Sao chép nội dung':'Copy request';cp.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(msg);cp.textContent=currentLang==='vi'?'Đã sao chép':'Copied'}catch(_){cp.textContent=currentLang==='vi'?'Hãy chọn và sao chép nội dung':'Please select and copy the text'}});box.appendChild(document.createElement('br'));box.appendChild(cp);const go=document.createElement('a');go.href='https://zalo.me/0933026860';go.target='_blank';go.rel='noopener';go.textContent=currentLang==='vi'?'Mở Zalo để gửi yêu cầu':'Open Zalo to send request';go.style='display:inline-block;margin:10px 0 0 8px;color:#C7A45F;text-decoration:underline';box.appendChild(go);box.scrollIntoView({behavior:'smooth',block:'nearest'});});
+// Set a minimum booking date to today in the visitor's browser.
+const dateField=document.getElementById('visitDate');const today=new Date();dateField.min=new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().slice(0,10);
+
+// Image safety net: if an image is missing because the folder was not extracted together,
+// show a branded placeholder instead of a broken-image icon.
+document.querySelectorAll('img').forEach(img=>{
+  img.addEventListener('error',()=>{
+    img.classList.add('image-load-failed');
+    img.alt = img.alt || 'THREE WORLD’S BAR';
+    img.style.background = 'linear-gradient(135deg,#0F2B1D,#1B563B)';
+    img.style.objectFit = 'contain';
+    img.style.padding = '18px';
+  }, {once:true});
+});
+
+</script>
+</body></html>
